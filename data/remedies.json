@@ -1,0 +1,105 @@
+{
+  "disclaimers": {
+    "general": "Esta información es educativa y no sustituye el consejo, diagnóstico o tratamiento de un profesional de la salud. Ante dudas o síntomas intensos, consulta a tu médica o médico.",
+    "essentialOilSafety": [
+      "Los aceites esenciales no se ingieren.",
+      "Diluye siempre en un aceite portador (almendras, coco, jojoba) antes de aplicar sobre la piel; nunca uses aceite esencial puro directo.",
+      "Haz una prueba de parche (aplica una gota diluida en el antebrazo y espera 24 h) antes del primer uso.",
+      "Evita el contacto con ojos, mucosas y heridas abiertas.",
+      "En embarazo, lactancia, con condiciones médicas o medicación en curso, consulta a un profesional antes de usar aceites esenciales o plantas medicinales.",
+      "Mantén los aceites esenciales fuera del alcance de niñas, niños y mascotas."
+    ]
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Fase menstrual",
+      "explanation": "Durante el sangrado el útero se contrae para desprender el endometrio; es normal sentir cólicos, cansancio o bajo ánimo. El calor y la relajación suelen aliviar.",
+      "plants": [
+        { "name": "Manzanilla", "forSymptoms": ["cramps", "moodSwings"], "how": "Infusión, 2-3 tazas al día", "why": "Efecto relajante y antiespasmódico suave, tradicionalmente usado para cólicos." },
+        { "name": "Jengibre", "forSymptoms": ["cramps", "nausea"], "how": "Infusión con rodajas frescas, 1-2 tazas al día", "why": "Se usa tradicionalmente para aliviar dolor y molestias digestivas asociadas al periodo." },
+        { "name": "Canela", "forSymptoms": ["cramps"], "how": "Infusión o añadida a otras bebidas calientes", "why": "Uso tradicional para el malestar menstrual; evitar en dosis altas." }
+      ],
+      "essentialOils": [
+        { "name": "Lavanda", "use": "difusión o masaje diluido en abdomen bajo", "dilution": "1-2% en aceite portador (aprox. 3-4 gotas por 10 ml)", "forSymptoms": ["cramps", "moodSwings"] },
+        { "name": "Salvia sclarea (esclarea)", "use": "masaje abdominal diluido", "dilution": "1-2% en aceite portador", "forSymptoms": ["cramps"], "caution": "Evitar en embarazo." }
+      ]
+    },
+    "follicular": {
+      "label": "Fase folicular",
+      "explanation": "Tras el sangrado, el estrógeno empieza a subir y la energía suele aumentar. Es un buen momento para actividad física y proyectos nuevos.",
+      "plants": [
+        { "name": "Té verde", "forSymptoms": ["fatigue"], "how": "1-2 tazas al día", "why": "Aporta un estímulo suave de energía; moderar por su contenido de cafeína." },
+        { "name": "Diente de león", "forSymptoms": ["bloating"], "how": "Infusión, 1 taza al día", "why": "Uso tradicional como apoyo digestivo y drenante." }
+      ],
+      "essentialOils": [
+        { "name": "Cítricos (limón, pomelo)", "use": "difusión ambiental", "dilution": "3-5 gotas en difusor", "forSymptoms": ["fatigue", "moodSwings"] }
+      ]
+    },
+    "ovulatory": {
+      "label": "Fase ovulatoria",
+      "explanation": "Alrededor de la ovulación el estrógeno alcanza su pico y algunas personas notan mayor energía, libido o leve molestia en un lado del abdomen (dolor ovulatorio).",
+      "plants": [
+        { "name": "Menta piperita", "forSymptoms": ["bloating", "headache"], "how": "Infusión, 1 taza tras las comidas", "why": "Uso tradicional para digestión y alivio de molestias leves." }
+      ],
+      "essentialOils": [
+        { "name": "Menta piperita", "use": "inhalación directa del frasco o difusión", "dilution": "2-3 gotas en difusor", "forSymptoms": ["headache"], "caution": "Evitar cerca de bebés y en embarazo." },
+        { "name": "Geranio", "use": "difusión", "dilution": "3-4 gotas en difusor", "forSymptoms": ["moodSwings"] }
+      ]
+    },
+    "luteal": {
+      "label": "Fase lútea",
+      "explanation": "En los días previos al periodo la progesterona domina y pueden aparecer síntomas de síndrome premenstrual: hinchazón, sensibilidad en senos, irritabilidad o antojos.",
+      "plants": [
+        { "name": "Manzanilla", "forSymptoms": ["moodSwings", "headache"], "how": "Infusión, 1-2 tazas al día", "why": "Efecto relajante suave, útil para la tensión premenstrual." },
+        { "name": "Sauzgatillo (Vitex agnus-castus)", "forSymptoms": ["moodSwings", "breastTenderness"], "how": "Según indicación del fabricante o profesional; no combinar con anticonceptivos hormonales sin consultar", "why": "Planta tradicionalmente asociada al equilibrio hormonal en fase lútea." },
+        { "name": "Hinojo", "forSymptoms": ["bloating"], "how": "Infusión, 1 taza al día", "why": "Uso tradicional para reducir hinchazón e inflamación abdominal." }
+      ],
+      "essentialOils": [
+        { "name": "Ylang ylang", "use": "difusión o baño", "dilution": "3-4 gotas en difusor o baño", "forSymptoms": ["moodSwings"] },
+        { "name": "Lavanda", "use": "baño o difusión nocturna", "dilution": "3-5 gotas en agua de baño", "forSymptoms": ["moodSwings", "headache"] }
+      ]
+    }
+  },
+  "lifeStages": {
+    "perimenopause": {
+      "label": "Perimenopausia",
+      "explanation": "Los niveles hormonales fluctúan de forma menos predecible, lo que puede traer sofocos, cambios de sueño y de ánimo. No sustituyen evaluación médica si los síntomas son intensos.",
+      "plants": [
+        { "name": "Salvia", "forSymptoms": ["hotFlashes"], "how": "Infusión, 1 taza al día", "why": "Uso tradicional para reducir sudoración y sofocos." },
+        { "name": "Cimicífuga (Black cohosh)", "forSymptoms": ["hotFlashes", "moodSwings"], "how": "Según indicación de fabricante o profesional", "why": "Planta ampliamente estudiada como apoyo en síntomas vasomotores; consultar antes de usar si hay antecedentes hormono-dependientes." }
+      ],
+      "essentialOils": [
+        { "name": "Menta piperita", "use": "inhalación o difusión durante un sofoco", "dilution": "2-3 gotas en difusor", "forSymptoms": ["hotFlashes"] },
+        { "name": "Lavanda", "use": "difusión nocturna", "dilution": "3-5 gotas en difusor", "forSymptoms": ["sleepChanges"] }
+      ]
+    },
+    "menopause": {
+      "label": "Menopausia",
+      "explanation": "Sin ciclos ya, el foco pasa al bienestar general y al manejo de síntomas puntuales como sofocos o cambios de ánimo.",
+      "plants": [
+        { "name": "Salvia", "forSymptoms": ["hotFlashes"], "how": "Infusión, 1 taza al día", "why": "Uso tradicional para sofocos." },
+        { "name": "Valeriana", "forSymptoms": ["sleepChanges"], "how": "Infusión antes de dormir", "why": "Uso tradicional como apoyo suave para el sueño." }
+      ],
+      "essentialOils": [
+        { "name": "Lavanda", "use": "difusión nocturna o baño", "dilution": "3-5 gotas", "forSymptoms": ["sleepChanges", "moodSwings"] }
+      ]
+    },
+    "postpartum": {
+      "label": "Posparto",
+      "explanation": "El retorno del ciclo varía mucho según lactancia y cada cuerpo. Prioriza descanso e hidratación.",
+      "plants": [
+        { "name": "Hinojo", "forSymptoms": ["bloating"], "how": "Infusión, 1 taza al día", "why": "Uso tradicional digestivo.", "caution": "Consultar si se está amamantando." }
+      ],
+      "essentialOils": [
+        { "name": "Lavanda", "use": "difusión ambiental (no sobre piel del bebé)", "dilution": "3-4 gotas en difusor", "forSymptoms": ["moodSwings"] }
+      ]
+    },
+    "pregnant": {
+      "label": "Embarazo",
+      "explanation": "Muchas plantas y aceites esenciales están contraindicados o requieren supervisión durante el embarazo.",
+      "plants": [],
+      "essentialOils": [],
+      "specialNotice": "Durante el embarazo, la mayoría de los aceites esenciales requieren supervisión profesional y varias plantas medicinales están contraindicadas. Consulta siempre con tu obstetra antes de usar cualquier remedio natural."
+    }
+  }
+}

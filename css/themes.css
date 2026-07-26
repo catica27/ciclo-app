@@ -1,0 +1,47 @@
+/* Paleta y variables de tema. Contraste verificado AA sobre fondo blanco/crema. */
+:root {
+  --color-primary: #8B5FBF;
+  --color-primary-dark: #6B3FA0;
+  --color-accent: #E85D75;
+  --color-bg: #FFF8FB;
+  --color-surface: #FFFFFF;
+  --color-text: #2B2130;
+  --color-text-muted: #6B5F73;
+  --color-border: #E6DCEC;
+  --color-focus: #1A73E8;
+  --color-success: #2E7D46;
+  --color-warning: #A15C00;
+  --color-danger: #C0324A;
+
+  /* Colores por fase del ciclo (fondos suaves, texto oscuro encima) */
+  --phase-menstrual: #F6C6D0;
+  --phase-menstrual-strong: #E85D75;
+  --phase-follicular: #CDE7D0;
+  --phase-follicular-strong: #4C9A5B;
+  --phase-ovulatory: #FCE8A8;
+  --phase-ovulatory-strong: #C99A1E;
+  --phase-luteal: #D9CFF2;
+  --phase-luteal-strong: #8B5FBF;
+  --phase-none: #EDEDED;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1B1520;
+    --color-surface: #26202C;
+    --color-text: #F3EEF7;
+    --color-text-muted: #C3B8CC;
+    --color-border: #3A3242;
+    --phase-menstrual: #5C2A38;
+    --phase-follicular: #234A30;
+    --phase-ovulatory: #4A3D14;
+    --phase-luteal: #3A2E5C;
+    --phase-none: #332C3A;
+  }
+}
+
+.phase-menstrual { background: var(--phase-menstrual); }
+.phase-follicular { background: var(--phase-follicular); }
+.phase-ovulatory { background: var(--phase-ovulatory); }
+.phase-luteal { background: var(--phase-luteal); }
+.phase-none { background: var(--phase-none); }

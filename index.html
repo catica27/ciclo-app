@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ciclo &mdash; seguimiento menstrual</title>
+<meta name="description" content="Seguimiento y trazabilidad del ciclo menstrual, privado y en tu dispositivo.">
+<meta name="theme-color" content="#8B5FBF">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/calendar.css">
+<link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+<a class="skip-link" href="#view-root">Saltar al contenido</a>
+
+<header class="app-header">
+  <div class="app-header__brand">
+    <span class="app-header__logo" aria-hidden="true">🌸</span>
+    <span class="app-header__title">Ciclo</span>
+  </div>
+  <button id="btn-settings" class="icon-button" type="button" aria-label="Ajustes">⚙️</button>
+</header>
+
+<main id="view-root" class="view-root" tabindex="-1" aria-live="polite">
+  <!-- Las vistas se renderizan aquí dinámicamente -->
+</main>
+
+<nav class="bottom-nav" aria-label="Navegación principal">
+  <button class="bottom-nav__item" data-route="calendar" type="button">
+    <span aria-hidden="true">📅</span><span>Calendario</span>
+  </button>
+  <button class="bottom-nav__item" data-route="timeline" type="button">
+    <span aria-hidden="true">📈</span><span>Historial</span>
+  </button>
+  <button class="bottom-nav__item" data-route="remedies" type="button">
+    <span aria-hidden="true">🌿</span><span>Remedios</span>
+  </button>
+  <button class="bottom-nav__item" data-route="education" type="button">
+    <span aria-hidden="true">📖</span><span>Aprende</span>
+  </button>
+  <button class="bottom-nav__item" data-route="settings" type="button">
+    <span aria-hidden="true">⚙️</span><span>Ajustes</span>
+  </button>
+</nav>
+
+<div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

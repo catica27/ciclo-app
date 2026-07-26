@@ -1,0 +1,80 @@
+{
+  "menarche": {
+    "title": "Tu primera menstruación",
+    "body": [
+      "Bienvenida. La primera menstruación (menarquia) suele llegar entre los 10 y los 15 años, y marca el inicio de tus ciclos, aunque el cuerpo todavía está aprendiendo a regularlos.",
+      "Es completamente normal que los primeros ciclos sean irregulares: pueden variar bastante en duración durante uno o dos años. No hay un único \"ciclo normal\" al principio, así que no te preocupes si no se parece al de nadie más.",
+      "Puedes registrar cada día de sangrado igual, aunque el patrón cambie mes a mes; con el tiempo la app irá mostrando promedios más útiles.",
+      "Sobre higiene: cambia la toalla, tampón o copa según el flujo (cada 4-8 horas aproximadamente), lávate las manos antes y después, y elige el método con el que te sientas más cómoda — no hay uno \"correcto\" para todas."
+    ],
+    "tips": [
+      "Lleva contigo protección de repaso los primeros días si tu ciclo aún es impredecible.",
+      "El dolor leve es común; el dolor muy intenso que te impide hacer tu día a día merece consultar con un profesional de salud."
+    ]
+  },
+  "regular": {
+    "title": "Ciclo regular",
+    "body": [
+      "Un ciclo \"típico\" dura entre 21 y 35 días, contados desde el primer día de sangrado hasta el día anterior al siguiente sangrado. Lo importante no es un número exacto, sino qué es habitual para ti.",
+      "El ciclo tiene cuatro fases: menstrual, folicular, ovulatoria y lútea, cada una con cambios hormonales que pueden influir en energía, ánimo y síntomas físicos."
+    ],
+    "tips": [
+      "Registrar de forma constante, aunque sea solo el sangrado, mejora mucho la precisión de las predicciones."
+    ]
+  },
+  "tryingToConceive": {
+    "title": "Buscando embarazo",
+    "body": [
+      "La ventana fértil son los días con mayor probabilidad de embarazo: los 5 días antes de la ovulación más el día de la ovulación.",
+      "Registrar temperatura basal, flujo cervical y tests de ovulación ayuda a afinar la estimación, sobre todo si tus ciclos son variables."
+    ],
+    "tips": [
+      "La temperatura basal se mide en reposo, apenas despiertas, siempre a la misma hora, para que sea comparable.",
+      "Si llevas más de 12 meses buscando embarazo (o 6 si tienes más de 35 años) sin lograrlo, vale la pena consultar a un profesional."
+    ]
+  },
+  "pregnant": {
+    "title": "Embarazo",
+    "body": [
+      "La edad gestacional se cuenta en semanas desde el primer día de tu última regla (FUR), no desde la concepción — por eso al confirmar el embarazo ya se cuentan un par de semanas.",
+      "Cada trimestre trae cambios distintos: el primero es de mayor adaptación hormonal, el segundo suele traer más energía, y el tercero es de preparación final para el parto."
+    ],
+    "trimesterMilestones": {
+      "1": "Semanas 1-13: formación de los órganos principales. Cansancio y náuseas son frecuentes.",
+      "2": "Semanas 14-26: suele mejorar la energía; es común empezar a notar movimiento fetal.",
+      "3": "Semanas 27-40: crecimiento final y preparación para el parto; los controles médicos se vuelven más frecuentes."
+    },
+    "tips": [
+      "El seguimiento de esta app es informativo: los controles prenatales con tu profesional de salud son la referencia principal."
+    ]
+  },
+  "postpartum": {
+    "title": "Posparto",
+    "body": [
+      "El retorno del ciclo tras el parto varía mucho: en quienes no amamantan puede volver en 6-8 semanas; con lactancia exclusiva puede tardar varios meses debido a la prolactina, que suprime la ovulación.",
+      "Los primeros sangrados posparto (loquios) no son un periodo menstrual, sino parte de la recuperación del útero."
+    ],
+    "tips": [
+      "Puedes ovular antes de que vuelva tu primer periodo, así que la ausencia de sangrado no equivale a ausencia de fertilidad."
+    ]
+  },
+  "perimenopause": {
+    "title": "Perimenopausia",
+    "body": [
+      "La perimenopausia es la transición hacia la menopausia y puede durar varios años. Los ciclos se vuelven menos predecibles: más cortos, más largos, o con sangrados de distinta intensidad.",
+      "Sofocos, cambios en el sueño y variaciones de ánimo son parte frecuente de esta etapa, por las fluctuaciones hormonales."
+    ],
+    "tips": [
+      "Registrar tus síntomas, aunque el ciclo sea irregular, ayuda a identificar patrones y a conversar con tu médica o médico si algo te preocupa."
+    ]
+  },
+  "menopause": {
+    "title": "Menopausia",
+    "body": [
+      "Se considera menopausia cuando han pasado 12 meses consecutivos sin sangrado. A partir de aquí la app deja de proyectar una próxima menstruación, pero puedes seguir registrando síntomas y bienestar general."
+    ],
+    "tips": [
+      "Cualquier sangrado después de confirmada la menopausia debe consultarse con un profesional de salud."
+    ]
+  }
+}

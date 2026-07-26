@@ -1,0 +1,58 @@
+[
+  {
+    "id": "que-es-el-ciclo",
+    "title": "¿Qué es el ciclo menstrual y cuáles son sus fases?",
+    "tags": ["general"],
+    "body": [
+      "El ciclo menstrual es el proceso hormonal que prepara al cuerpo cada mes para un posible embarazo. Se cuenta desde el primer día de sangrado hasta el día antes del siguiente.",
+      "Fase menstrual: se desprende el endometrio (sangrado). Fase folicular: el estrógeno sube y maduran los folículos ováricos. Fase ovulatoria: se libera un óvulo. Fase lútea: el cuerpo se prepara para un posible embarazo o, si no lo hay, da paso a un nuevo sangrado."
+    ]
+  },
+  {
+    "id": "senales-de-alerta",
+    "title": "Señales que ameritan consulta médica",
+    "tags": ["general"],
+    "isRedFlag": true,
+    "body": [
+      "Consulta a un profesional de salud si notas: ciclos muy irregulares de forma persistente, ausencia de periodo por más de 3 meses (sin embarazo o etapa de menopausia), sangrado que empapa una toalla o tampón cada hora durante varias horas seguidas, dolor menstrual muy intenso que interfiere con tu vida diaria, sangrado entre periodos, o sangrado después de confirmada la menopausia.",
+      "Esta app no diagnostica: si algo de lo anterior te pasa, es momento de una consulta médica, no de esperar más registros."
+    ]
+  },
+  {
+    "id": "salud-hormonal-habitos",
+    "title": "Salud hormonal y hábitos por fase",
+    "tags": ["general"],
+    "body": [
+      "Sueño: mantener horarios regulares ayuda a la estabilidad hormonal, especialmente en fase lútea, cuando el sueño puede verse más afectado.",
+      "Alimentación: durante el sangrado, cuerpos con pérdida de hierro pueden beneficiarse de alimentos ricos en hierro (legumbres, vegetales de hoja verde).",
+      "Ejercicio: en fase folicular y ovulatoria muchas personas notan más energía para entrenamientos intensos; en fase lútea y menstrual puede sentar mejor bajar la intensidad (caminatas, yoga, movilidad)."
+    ]
+  },
+  {
+    "id": "higiene-menstrual-basica",
+    "title": "Higiene menstrual básica",
+    "tags": ["menarche"],
+    "body": [
+      "Cambia tu protección (toalla, tampón o copa) cada 4-8 horas según el flujo, y lávate las manos antes y después.",
+      "No existe un método \"correcto\" único: toallas, tampones, copa menstrual o ropa interior absorbente son opciones válidas; prueba y elige la que te resulte más cómoda."
+    ]
+  },
+  {
+    "id": "ventana-fertil-explicada",
+    "title": "Cómo se estima la ventana fértil",
+    "tags": ["tryingToConceive", "regular"],
+    "body": [
+      "El óvulo vive aproximadamente 24 horas tras ser liberado, pero los espermatozoides pueden sobrevivir varios días en el cuerpo. Por eso la ventana fértil incluye los días previos a la ovulación, no solo el día exacto.",
+      "La app estima la ovulación en función de la duración promedio de tus ciclos; los signos físicos (flujo cervical tipo clara de huevo, temperatura basal, tests de ovulación) ayudan a afinar la estimación."
+    ]
+  },
+  {
+    "id": "perimenopausia-que-esperar",
+    "title": "Perimenopausia: qué es normal esperar",
+    "tags": ["perimenopause"],
+    "body": [
+      "Ciclos que cambian de duración de un mes a otro, sofocos, sudores nocturnos, cambios de ánimo y alteraciones del sueño son parte frecuente de esta etapa de transición hormonal, y no significan que algo esté mal.",
+      "Cada cuerpo vive esta transición de forma distinta; llevar registro ayuda a distinguir lo habitual de lo que vale la pena consultar."
+    ]
+  }
+]
